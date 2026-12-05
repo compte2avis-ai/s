@@ -1,0 +1,14 @@
+{
+  "name": "sms-project",
+  "version": "1.0.0",
+  "description": "Site personnel d'envoi de SMS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "twilio": "^5.4.0"
+  }
+}
